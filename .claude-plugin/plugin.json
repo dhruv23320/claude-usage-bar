@@ -1,0 +1,1 @@
+{ "name": "usage-bar", "version": "0.1.0", "description": "Shows your Claude plan usage (5 hour and weekly limits) and context fill above the prompt", "types": "./types/index.d.ts" }
